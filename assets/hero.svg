@@ -1,0 +1,87 @@
+<svg width="860" height="186" viewBox="0 0 860 186" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep rich atmospheric background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="52%" stop-color="#131B36"/>
+      <stop offset="100%" stop-color="#0C2438"/>
+    </linearGradient>
+
+    <!-- Soft Aurora Glows -->
+    <radialGradient id="aurora1" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora2" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <!-- Gradient border -->
+    <linearGradient id="stroke-grad" x1="0" y1="0" x2="860" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Text highlight gradient -->
+    <linearGradient id="accent-text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="50%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <clipPath id="clip-card">
+      <rect x="0" y="0" width="860" height="186" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .pulse { animation: breathe 2.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clip-card)">
+    <rect width="860" height="186" fill="url(#bg)"/>
+    <rect width="860" height="186" fill="url(#grid)"/>
+    <rect width="860" height="186" fill="url(#aurora1)"/>
+    <rect width="860" height="186" fill="url(#aurora2)"/>
+
+    <!-- Subtle decorative orbital arcs on right -->
+    <circle cx="775" cy="93" r="118" stroke="#38BDF8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="775" cy="93" r="76" stroke="#818CF8" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="775" cy="93" r="36" fill="#38BDF8" fill-opacity="0.06" stroke="#7DD3FC" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="775" cy="93" r="5" fill="#38BDF8" class="pulse"/>
+    <circle cx="715" cy="46" r="3" fill="#A5B4FC" fill-opacity="0.8"/>
+    <circle cx="672" cy="128" r="2.5" fill="#7DD3FC" fill-opacity="0.7"/>
+
+    <!-- Center-left Typography -->
+    <!-- Top pill -->
+    <rect x="42" y="30" width="214" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="57" cy="43" r="3.5" fill="#34D399" class="pulse"/>
+    <text x="68" y="47" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">AI-First System Builder</text>
+
+    <!-- Main Name -->
+    <text x="42" y="106" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Renkin</text>
+    <text x="196" y="106" class="mono" font-size="16" font-weight="500" fill="#64748B">/ rennzhang</text>
+
+    <!-- Personal Philosophy Line -->
+    <text x="42" y="140" class="sans" font-size="15.5" font-weight="500" fill="url(#accent-text)">Building a self-evolving Personal AI OS — beyond single-session limits.</text>
+    <text x="42" y="162" class="mono" font-size="12" fill="#94A3B8">Ship v0 · Hit the wall · Turn scars into rules · Outgrow every label</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="858.5" height="184.5" rx="15.5" stroke="url(#stroke-grad)" stroke-width="1.5"/>
+</svg>
