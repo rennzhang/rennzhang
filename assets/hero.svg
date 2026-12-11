@@ -69,17 +69,17 @@
 
     <!-- Center-left Typography -->
     <!-- Top pill -->
-    <rect x="42" y="30" width="214" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <rect x="42" y="30" width="166" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.14"/>
     <circle cx="57" cy="43" r="3.5" fill="#34D399" class="pulse"/>
-    <text x="68" y="47" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">AI-First System Builder</text>
+    <text x="68" y="47" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">AI-First Builder</text>
 
     <!-- Main Name -->
     <text x="42" y="106" class="sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Renkin</text>
     <text x="196" y="106" class="mono" font-size="16" font-weight="500" fill="#64748B">/ rennzhang</text>
 
     <!-- Personal Philosophy Line -->
-    <text x="42" y="140" class="sans" font-size="15.5" font-weight="500" fill="url(#accent-text)">Building a self-evolving Personal AI OS — beyond single-session limits.</text>
-    <text x="42" y="162" class="mono" font-size="12" fill="#94A3B8">Ship v0 · Hit the wall · Turn scars into rules · Outgrow every label</text>
+    <text x="42" y="140" class="sans" font-size="15.5" font-weight="500" fill="url(#accent-text)">I build personal AI tools to see how far one person can go.</text>
+    <text x="42" y="162" class="mono" font-size="12" fill="#94A3B8">If I have to correct an AI twice, I turn it into a rule.</text>
   </g>
 
   <!-- Crisp Outer Border -->
