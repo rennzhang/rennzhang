@@ -1,43 +1,28 @@
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="80%">
-</div>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/5679180/79618120-0daffb80-80be-11ea-819e-d2b0fa904d07.gif" width="27px">
-  <br><br />
-  <samp>
-    😆 Hey! Welcome to my profile
-    <br />
-    <br />🍉 Take a look at my stats  🌱
-    <br />
-    <br />
-  </samp>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100"><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
-<img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="100">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="100">
-</div>
-<br><br>   
+### Hi, I'm Renkin 👋
 
+Product Engineer building **local-first AI agent tooling** and a **personal AI control plane**.  
+Focused on making coding agents remember lessons, collaborate across models, and stay genuinely useful without getting noisy.
 
+> 产品工程师，专注构建 **Local-first AI Agent 工具链** 与 **个人 AI 中枢**。  
+> 关注让 Coding Agent 记住踩坑经验、跨模型协作，并在低打扰的前提下真正融入日常工作流。
 
-| <a> <img align="center" src="https://github-readme-stats.vercel.app/api?username=rennzhang&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="rennzhang's github stats" /> </a> | <a> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rennzhang&layout=compact&theme=buefy&hide_border=true" /> </a> | 
-| ------------- | ------------- |
+#### Featured Projects · 代表作品
 
-</p>
+- [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) — Stop teaching your coding agent the same lesson twice. A local-first prompt-time experience recall layer.  
+  *让 AI Coding Agent 别再犯同样的错：本机优先的经验沉淀与按需召回层。*
+- [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) — Unified CLI & skill layer to dispatch tasks across local AI coding agents and models.  
+  *用一套统一命令与 Skill 调度本机多个 AI Coding CLI 与异构模型。*
+- [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) — CodeMirror editor component for Vue 3 (`240+ ★`).  
+  *Vue 3 的 CodeMirror 代码编辑器组件。*
+- [**easy-espanso**](https://github.com/rennzhang/easy-espanso) — Visual GUI for Espanso text expander.  
+  *Espanso 文本扩展工具的图形化管理界面。*
 
-## Open source contribution
-### [codemirror-editor-vue3](https://rennzhang.github.io/codemirror-editor-vue3/) 
-This is a perfect choice for integrating the CodeMirror text editor in Vue 3. codemirror-editor-vue3 provides a simple and powerful way for you to take full advantage of CodeMirror's features in Vue 3 projects. It supports syntax highlighting Features like code completion and code folding make your editing experience more efficient and enjoyable
+#### Currently Exploring · 当前方向
+
+- **Personal AI Control Plane（个人 AI 中枢）** — Unifying scheduling, reminders, email triage, memory, and proactive low-noise bots into one local-first workflow.
+- **Multi-Agent Orchestration（多模型协同）** — Routing coding, review, and research tasks across heterogeneous models and local CLIs.
+- **Agent Experience & Memory（经验与记忆演化）** — Turning real session corrections into durable, reviewed rules that compound over time.
 
 ---
 
-More information can be found on the [Renkin 的扯淡日记](https://blog-renkins-projects.vercel.app/)
-
----
-
-目前在招工作，也接兼职或项目合作~
-Currently recruiting for work, also taking on part-time jobs or project collaborations.
+[X (@aidev_ren)](https://x.com/aidev_ren) · [Blog](https://blog-renkins-projects.vercel.app/) · [GitHub](https://github.com/rennzhang)
