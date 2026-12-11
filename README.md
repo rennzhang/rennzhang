@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Renkin — AI-First Builder" width="100%" />
+<img src="./assets/hero.svg" alt="Ryan — AI-First Builder" width="100%" />
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=760&lines=If+I+have+to+correct+an+AI+twice%2C+I+turn+it+into+reusable+experience+%26+skills.;If+you+hit+a+wall%2C+hit+it+hard+%E2%80%94+build+rough+and+punch+through.;AI+makes+it+easy+to+add+features%3B+I+spend+more+time+deleting+them." alt="Typing SVG" />
