@@ -25,7 +25,7 @@
 | **Personal AI OS** `Private` | My local-first digital extension: structured long-term memory, multi-model orchestration, cross-device/IM bridges &amp; low-noise proactive bots |
 | [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) | Stop teaching your coding agent the same lesson twice — human-reviewed, prompt-time experience recall |
 | [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) | One CLI &amp; skill layer to run and cross-check tasks across local coding agents and models |
-| [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) | CodeMirror editor component for Vue 3 (`~80k/mo` npm downloads) |
+| [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) | CodeMirror editor component for Vue 3 (`248★` · `~80k/mo` npm downloads) |
 | [**easy-espanso**](https://github.com/rennzhang/easy-espanso) | Visual desktop GUI for Espanso text expander |
 
 <br/>
