@@ -20,12 +20,13 @@
 
 ### What I'm Building
 
-| Era | Project | What it does |
-| :--- | :--- | :--- |
-| `2026` | **Personal AI OS** `Private` | My local-first digital extension: structured long-term memory, multi-model orchestration, cross-device/IM bridges &amp; low-noise proactive bots |
-| `2026` | [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) | Stop teaching your coding agent the same lesson twice — human-reviewed, prompt-time experience recall |
-| `2026` | [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) | One CLI &amp; skill layer to run and cross-check tasks across local coding agents and models |
-| `2021–25` | [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) · [**easy-espanso**](https://github.com/rennzhang/easy-espanso) | Vue 3 CodeMirror editor (`~80k/mo` npm downloads) &amp; desktop GUI for Espanso |
+| Project | What it does |
+| :--- | :--- |
+| **Personal AI OS** `Private` | My local-first digital extension: structured long-term memory, multi-model orchestration, cross-device/IM bridges &amp; low-noise proactive bots |
+| [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) | Stop teaching your coding agent the same lesson twice — human-reviewed, prompt-time experience recall |
+| [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) | One CLI &amp; skill layer to run and cross-check tasks across local coding agents and models |
+| [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) | CodeMirror editor component for Vue 3 (`~80k/mo` npm downloads) |
+| [**easy-espanso**](https://github.com/rennzhang/easy-espanso) | Visual desktop GUI for Espanso text expander |
 
 <br/>
 
