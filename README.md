@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Renkin — AI-First System Builder" width="100%" />
+<img src="./assets/hero.svg" alt="Renkin — AI-First Builder" width="100%" />
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=680&lines=Not+automating+to+slack+off+%E2%80%94+building+to+break+human+limits;Ship+an+ugly+v0.+Hit+the+wall.+Turn+scars+into+rules.;Never+trust+one+model+%E2%80%94+cross-examine+everything;Product+judgment+%26+system+architecture+%3E+code+fetishism" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=700&lines=If+I+have+to+correct+an+AI+twice%2C+I+turn+it+into+a+rule.;I+build+rough%2C+hit+the+wall+early%2C+and+iterate+until+it+breaks+through.;AI+makes+it+easy+to+add+features%3B+I+spend+more+time+deleting+them." alt="Typing SVG" />
 </p>
 
 <p>
@@ -20,23 +20,21 @@
 
 ### What I'm Building
 
-> **🧠 Personal AI OS** &nbsp; `Private · Self-Evolving`  
-> A local-first digital extension built to push past single-session and single-human limits — unifying structured long-term memory, multi-model orchestration, cross-device/IM bridges, mechanical entropy gates, and low-noise proactive bots.
-
-- 🔁 [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) — Stop teaching your coding agent the same lesson twice *(local-first prompt-time experience recall)*
-- ⚡ [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) — Unified CLI & skill layer to orchestrate and cross-verify tasks across local AI coding CLIs
-- 🧩 [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) & [**easy-espanso**](https://github.com/rennzhang/easy-espanso) — Earlier open-source craft for Vue 3 & desktop productivity
+| Era | Project | What it does |
+| :--- | :--- | :--- |
+| `2026` | **Personal AI OS** `Private` | My local-first digital extension: structured long-term memory, multi-model orchestration, cross-device/IM bridges &amp; low-noise proactive bots |
+| `2026` | [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) | Stop teaching your coding agent the same lesson twice — human-reviewed, prompt-time experience recall |
+| `2026` | [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) | One CLI &amp; skill layer to run and cross-check tasks across local coding agents and models |
+| `2021–25` | [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) · [**easy-espanso**](https://github.com/rennzhang/easy-espanso) | Vue 3 CodeMirror editor (`~80k/mo` npm downloads) &amp; desktop GUI for Espanso |
 
 <br/>
 
-### How I Build
+### How I Work
 
-Explorer-type builder transitioning from **Coder → AI-First System Builder** — syntax is cheap now; problem definition, product judgment, and system architecture are the real leverage.
-
-- `01` **Ship v0, break through** — Start rough, hit reality fast, iterate relentlessly until it compounds.
-- `02` **Cross-examine models** — Never trust single-model flattery; pair heterogeneous agents to expose blind spots.
-- `03` **Turn scars into rules** — Every repeated mistake belongs in a local recall layer, not your head.
-- `04` **Extend human bandwidth** — Build systems that carry your judgment, not just automate chores.
+- `01` **If I have to correct an AI twice, I turn it into a rule.**
+- `02` **I don't plan my way out—I build rough, hit the wall early, and keep iterating until it breaks through.**
+- `03` **AI makes it easy to add features; I spend more time deleting them.**
+- `04` **I never trust a single model—or an "it's fixed" without seeing it run.**
 
 <br/>
 
@@ -66,5 +64,5 @@ Explorer-type builder transitioning from **Coder → AI-First System Builder** �
 </p>
 
 <p align="center">
-  <sub><em>Evolve continuously. Outgrow every label.</em></sub>
+  <sub><em>I build personal AI tools to see how far one person can go.</em></sub>
 </p>
