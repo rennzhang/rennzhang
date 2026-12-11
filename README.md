@@ -16,61 +16,29 @@
 
 </div>
 
+<br/>
+
 ### What I'm Building
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧠 Personal AI OS <sub><code>Private · Self-Evolving</code></sub></h4>
-      <p>
-        A local-first digital extension built to push past single-session and single-human limits — unifying structured long-term memory, multi-model orchestration, cross-device/IM bridges, mechanical entropy gates, and low-noise proactive bots.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔁 <a href="https://github.com/rennzhang/oh-my-experience">oh-my-experience</a> <sub><code>Open Source</code></sub></h4>
-      <p>
-        Stop teaching your coding agent the same lesson twice. Turns real session corrections into reviewed experience cards and recalls them at prompt time before the mistake repeats.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/rennzhang/ai-dispatch">ai-dispatch</a> <sub><code>Open Source</code></sub></h4>
-      <p>
-        A unified CLI and skill layer to dispatch, route, and cross-verify tasks across local AI coding CLIs and heterogeneous models without vendor lock-in.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧩 Earlier Craft <sub><code>Open Source</code></sub></h4>
-      <p>
-        <a href="https://github.com/rennzhang/codemirror-editor-vue3"><strong>codemirror-editor-vue3</strong></a> (Vue 3 CodeMirror component) and <a href="https://github.com/rennzhang/easy-espanso"><strong>easy-espanso</strong></a> (GUI for Espanso) — built during my frontend &amp; productivity tooling years.
-      </p>
-    </td>
-  </tr>
-</table>
+> **🧠 Personal AI OS** &nbsp; `Private · Self-Evolving`  
+> A local-first digital extension built to push past single-session and single-human limits — unifying structured long-term memory, multi-model orchestration, cross-device/IM bridges, mechanical entropy gates, and low-noise proactive bots.
 
-### Who I Am & Operating Principles
+- 🔁 [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) — Stop teaching your coding agent the same lesson twice *(local-first prompt-time experience recall)*
+- ⚡ [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) — Unified CLI & skill layer to orchestrate and cross-verify tasks across local AI coding CLIs
+- 🧩 [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) & [**easy-espanso**](https://github.com/rennzhang/easy-espanso) — Earlier open-source craft for Vue 3 & desktop productivity
 
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <p>
-        An explorer-type builder transitioning from <strong>Coder → AI-First System Builder</strong>.
-      </p>
-      <p>
-        I dropped code perfectionism a while ago — syntax is cheap now; <strong>problem definition, product judgment, and system architecture</strong> are the real leverage. I'm skeptical of AI hype and single-model flattery, so I verify in real workflows, hit walls early, and keep what actually survives contact with reality.
-      </p>
-    </td>
-    <td width="52%" valign="top">
-      <p>
-        <code>01</code> <strong>Ship v0, break through</strong> — Build something rough fast, then iterate relentlessly.<br/>
-        <code>02</code> <strong>Cross-examine models</strong> — Pair heterogeneous agents to expose blind spots.<br/>
-        <code>03</code> <strong>Compound every lesson</strong> — Repeated mistakes belong in a recall layer, not memory.<br/>
-        <code>04</code> <strong>Extend human bandwidth</strong> — Build systems that carry your judgment, not just tasks.
-      </p>
-    </td>
-  </tr>
-</table>
+<br/>
+
+### How I Build
+
+Explorer-type builder transitioning from **Coder → AI-First System Builder** — syntax is cheap now; problem definition, product judgment, and system architecture are the real leverage.
+
+- `01` **Ship v0, break through** — Start rough, hit reality fast, iterate relentlessly until it compounds.
+- `02` **Cross-examine models** — Never trust single-model flattery; pair heterogeneous agents to expose blind spots.
+- `03` **Turn scars into rules** — Every repeated mistake belongs in a local recall layer, not your head.
+- `04` **Extend human bandwidth** — Build systems that carry your judgment, not just automate chores.
+
+<br/>
 
 ### Daily Workbench
 
@@ -87,7 +55,7 @@
   <img src="https://img.shields.io/badge/-Gemini_CLI-6366F1?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-### Contribution Pulse
+<br/>
 
 <p align="center">
   <picture>
