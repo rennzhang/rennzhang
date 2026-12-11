@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>Renkin</h1>
+<img src="./assets/hero.svg" alt="Renkin — AI-First System Builder" width="100%" />
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=680&lines=Not+automating+to+slack+off+%E2%80%94+building+to+break+human+limits;Ship+an+ugly+v0.+Hit+the+wall.+Turn+scars+into+rules.;Never+trust+one+model+%E2%80%94+cross-examine+everything;Product+judgment+%26+system+architecture+%3E+code+fetishism" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=680&lines=Not+automating+to+slack+off+%E2%80%94+building+to+break+human+limits;Ship+an+ugly+v0.+Hit+the+wall.+Turn+scars+into+rules.;Never+trust+one+model+%E2%80%94+cross-examine+everything;Product+judgment+%26+system+architecture+%3E+code+fetishism" alt="Typing SVG" />
 </p>
 
 <p>
@@ -15,31 +15,6 @@
 </p>
 
 </div>
-
----
-
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <h3>Who I Am</h3>
-      <p>
-        An explorer-type builder transitioning from <strong>Coder → AI-First System Builder</strong>.
-      </p>
-      <p>
-        I dropped code perfectionism a while ago — syntax is cheap now; <strong>problem definition, product judgment, and system architecture</strong> are the real leverage. I'm skeptical of AI hype and single-model flattery, so I verify in real workflows, hit walls early, and keep what actually survives contact with reality.
-      </p>
-    </td>
-    <td width="52%" valign="top">
-      <h3>Operating Principles</h3>
-      <p>
-        <code>01</code> <strong>Ship v0, break through</strong> — Build something rough fast, then iterate relentlessly.<br/>
-        <code>02</code> <strong>Cross-examine models</strong> — Pair heterogeneous agents to expose blind spots.<br/>
-        <code>03</code> <strong>Compound every lesson</strong> — Repeated mistakes belong in a recall layer, not memory.<br/>
-        <code>04</code> <strong>Extend human bandwidth</strong> — Build systems that carry your judgment, not just tasks.
-      </p>
-    </td>
-  </tr>
-</table>
 
 ### What I'm Building
 
@@ -74,6 +49,29 @@
   </tr>
 </table>
 
+### Who I Am & Operating Principles
+
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <p>
+        An explorer-type builder transitioning from <strong>Coder → AI-First System Builder</strong>.
+      </p>
+      <p>
+        I dropped code perfectionism a while ago — syntax is cheap now; <strong>problem definition, product judgment, and system architecture</strong> are the real leverage. I'm skeptical of AI hype and single-model flattery, so I verify in real workflows, hit walls early, and keep what actually survives contact with reality.
+      </p>
+    </td>
+    <td width="52%" valign="top">
+      <p>
+        <code>01</code> <strong>Ship v0, break through</strong> — Build something rough fast, then iterate relentlessly.<br/>
+        <code>02</code> <strong>Cross-examine models</strong> — Pair heterogeneous agents to expose blind spots.<br/>
+        <code>03</code> <strong>Compound every lesson</strong> — Repeated mistakes belong in a recall layer, not memory.<br/>
+        <code>04</code> <strong>Extend human bandwidth</strong> — Build systems that carry your judgment, not just tasks.
+      </p>
+    </td>
+  </tr>
+</table>
+
 ### Daily Workbench
 
 <p align="center">
@@ -98,8 +96,6 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
   </picture>
 </p>
-
----
 
 <p align="center">
   <sub><em>Evolve continuously. Outgrow every label.</em></sub>
