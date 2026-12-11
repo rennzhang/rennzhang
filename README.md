@@ -19,6 +19,7 @@ Focused on making coding agents remember lessons, collaborate across models, and
 ---
 
 <p>
-  <a href="https://x.com/aidev_ren"><img src="https://img.shields.io/badge/X-@aidev__ren-000000?style=flat-square&logo=x&logoColor=white" alt="X (@aidev_ren)" /></a>
-  <a href="https://blog-renkins-projects.vercel.app/"><img src="https://img.shields.io/badge/Blog-Renkin-24292F?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="https://x.com/aidev_ren"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/e6edf3" /><img src="https://cdn.simpleicons.org/x/1f2328" width="14" height="14" alt="X" align="absmiddle" /></picture>&nbsp;@aidev_ren</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://blog-renkins-projects.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rss/e6edf3" /><img src="https://cdn.simpleicons.org/rss/1f2328" width="14" height="14" alt="Blog" align="absmiddle" /></picture>&nbsp;Blog</a>
 </p>
