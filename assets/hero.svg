@@ -79,7 +79,7 @@
 
     <!-- Personal Philosophy Line -->
     <text x="42" y="140" class="sans" font-size="15.5" font-weight="500" fill="url(#accent-text)">I build personal AI tools to see how far one person can go.</text>
-    <text x="42" y="162" class="mono" font-size="12" fill="#94A3B8">If I have to correct an AI twice, I turn it into a rule.</text>
+    <text x="42" y="162" class="mono" font-size="12" fill="#94A3B8">If I have to correct an AI twice, I turn it into reusable experience &amp; skills.</text>
   </g>
 
   <!-- Crisp Outer Border -->
