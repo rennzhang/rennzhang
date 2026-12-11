@@ -3,7 +3,7 @@
 <img src="./assets/hero.svg" alt="Renkin — AI-First Builder" width="100%" />
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=760&lines=If+I+have+to+correct+an+AI+twice%2C+I+turn+it+into+reusable+experience+%26+skills.;I+build+rough%2C+hit+the+wall+early%2C+and+iterate+until+it+breaks+through.;AI+makes+it+easy+to+add+features%3B+I+spend+more+time+deleting+them." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=760&lines=If+I+have+to+correct+an+AI+twice%2C+I+turn+it+into+reusable+experience+%26+skills.;If+you+hit+a+wall%2C+hit+it+hard+%E2%80%94+build+rough+and+punch+through.;AI+makes+it+easy+to+add+features%3B+I+spend+more+time+deleting+them." alt="Typing SVG" />
 </p>
 
 <p>
@@ -32,7 +32,7 @@
 ### How I Work
 
 - `01` **If I have to correct an AI twice, I turn it into reusable experience &amp; skills.**
-- `02` **I don't plan my way out—I build rough, hit the wall early, and keep iterating until it breaks through.**
+- `02` **If you hit a wall, hit it hard — I build rough, test against reality, and keep iterating until it breaks through.**
 - `03` **AI makes it easy to add features; I spend more time deleting them.**
 - `04` **I never trust a single model—or an "it's fixed" without seeing it run.**
 
