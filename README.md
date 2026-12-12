@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" alt="Codex"></a>
-  <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code"></a>
-  <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Antigravity"></a>
-  <a href="https://omp.sh/"><img src="./assets/omp.svg" alt="OMP"></a>
-  <a href="https://t3.codes/"><picture><source media="(min-width: 540px) and (max-width: 675px), (min-width: 825px) and (max-width: 965px), (min-width: 1012px) and (max-width: 1020px)" srcset="./assets/t3-wide.svg"><img src="./assets/t3.svg" alt="T3 Code"></picture></a>
-  <a href="https://herdr.dev/"><picture><source media="(min-width: 540px) and (max-width: 675px), (min-width: 825px) and (max-width: 965px), (min-width: 1012px) and (max-width: 1020px)" srcset="./assets/herdr-wide.svg"><img src="./assets/herdr.svg" alt="Herdr"></picture></a>
+  <a href="https://openai.com/codex/" title="Codex"><img src="./assets/codex.svg" alt="Codex"></a>
+  <a href="https://claude.com/product/claude-code" title="Claude Code"><img src="./assets/claude.svg" alt="Claude Code"></a>
+  <a href="https://antigravity.google/" title="Antigravity"><img src="./assets/antigravity.svg" alt="Antigravity"></a>
+  <a href="https://omp.sh/" title="OMP"><img src="./assets/omp.svg" alt="OMP"></a>
+  <a href="https://t3.codes/" title="T3 Code"><img src="./assets/t3.svg" alt="T3 Code"></a>
+  <a href="https://herdr.dev/" title="Herdr"><img src="./assets/herdr.svg" alt="Herdr"></a>
 </p>
 
 <table align="left">
