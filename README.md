@@ -5,6 +5,15 @@
   I’m building tools so my AI agents can work together and learn from my&nbsp;corrections.
 </p>
 
+<p align="center">
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" alt="Codex"></a>
+  <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code"></a>
+  <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Antigravity"></a>
+  <a href="https://omp.sh/"><img src="./assets/omp.svg" alt="OMP"></a>
+  <a href="https://t3.codes/"><picture><source media="(min-width: 540px) and (max-width: 675px), (min-width: 825px) and (max-width: 965px), (min-width: 1012px) and (max-width: 1020px)" srcset="./assets/t3-wide.svg"><img src="./assets/t3.svg" alt="T3 Code"></picture></a>
+  <a href="https://herdr.dev/"><picture><source media="(min-width: 540px) and (max-width: 675px), (min-width: 825px) and (max-width: 965px), (min-width: 1012px) and (max-width: 1020px)" srcset="./assets/herdr-wide.svg"><img src="./assets/herdr.svg" alt="Herdr"></picture></a>
+</p>
+
 <table align="left">
 <tr><td valign="top">
 
@@ -28,11 +37,7 @@
 </td></tr>
 </table>
 
-<p align="center">
-  <img src="./assets/coast.svg" width="342" alt="The traveler rests on a grassy headland, looking back at the lighthouse.">
-</p>
-
-<h3 align="center">A few habits</h3>
+<h3 align="center"><br>A few habits</h3>
 
 <p align="center">When AI says “It’s fixed,” I ask it to <strong>show&nbsp;me</strong>.</p>
 
@@ -44,18 +49,21 @@
   <a href="https://blog-renkins-projects.vercel.app/">Blog ↗</a> &nbsp; · &nbsp; <a href="https://x.com/aidev_ren">X ↗</a>
 </p>
 
+<p align="center">
+  <img src="./assets/coast.svg" width="316" alt="The traveler rests on a grassy headland, looking back at the lighthouse.">
+</p>
+
 <br clear="both">
 
 <p align="center">
   <strong>Selected writing</strong> · 中文<br>
-  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/figma-to-code-last-mile.html">The last 10% of Figma to code&nbsp;↗</a><br>
-  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/BMAD-workflow.html">Why I code in separate AI chats&nbsp;↗</a>
+  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/figma-to-code-last-mile.html">The&nbsp;last&nbsp;10%&nbsp;of&nbsp;Figma&nbsp;to&nbsp;code&nbsp;↗</a>&emsp; <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/BMAD-workflow.html">Why&nbsp;I&nbsp;code&nbsp;in&nbsp;separate&nbsp;AI&nbsp;chats&nbsp;↗</a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
-    <img width="62%" alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
+    <img width="74%" alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
   </picture>
 </p>
