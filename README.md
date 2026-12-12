@@ -1,69 +1,61 @@
-<div align="center">
-
-<img src="./assets/hero.svg" alt="Ryan — AI-First Builder" width="100%" />
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=760&lines=If+I+have+to+correct+an+AI+twice%2C+I+turn+it+into+reusable+experience+%26+skills.;If+you+hit+a+wall%2C+hit+it+hard+%E2%80%94+build+rough+and+punch+through.;AI+makes+it+easy+to+add+features%3B+I+spend+more+time+deleting+them." alt="Typing SVG" />
-</p>
-
-<p>
-  <a href="https://x.com/aidev_ren"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/e6edf3" /><img src="https://cdn.simpleicons.org/x/1f2328" width="14" height="14" alt="X" align="absmiddle" /></picture>&nbsp;@aidev_ren</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://blog-renkins-projects.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rss/e6edf3" /><img src="https://cdn.simpleicons.org/rss/1f2328" width="14" height="14" alt="Blog" align="absmiddle" /></picture>&nbsp;Blog</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/rennzhang"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/e6edf3" /><img src="https://cdn.simpleicons.org/github/1f2328" width="14" height="14" alt="GitHub" align="absmiddle" /></picture>&nbsp;GitHub</a>
-</p>
-
-</div>
-
-<br/>
-
-### What I'm Building
-
-| Project | What it does |
-| :--- | :--- |
-| **Personal AI OS** `Private` | My local-first digital extension: structured long-term memory, multi-model orchestration, cross-device/IM bridges &amp; low-noise proactive bots |
-| [**oh-my-experience**](https://github.com/rennzhang/oh-my-experience) | Stop teaching your coding agent the same lesson twice — human-reviewed, prompt-time experience recall |
-| [**ai-dispatch**](https://github.com/rennzhang/ai-dispatch) | One CLI &amp; skill layer to run and cross-check tasks across local coding agents and models |
-| [**codemirror-editor-vue3**](https://github.com/rennzhang/codemirror-editor-vue3) | CodeMirror editor component for Vue 3 (`248★` · `~80k/mo` npm downloads) |
-| [**easy-espanso**](https://github.com/rennzhang/easy-espanso) | Visual desktop GUI for Espanso text expander |
-
-<br/>
-
-### How I Work
-
-- `01` **If I have to correct an AI twice, I turn it into reusable experience &amp; skills.**
-- `02` **If you hit a wall, hit it hard — I build rough, test against reality, and keep iterating until it breaks through.**
-- `03` **AI makes it easy to add features; I spend more time deleting them.**
-- `04` **I never trust a single model—or an "it's fixed" without seeing it run.**
-
-<br/>
-
-### Daily Workbench
+<img src="./assets/summer.svg" width="100%" alt="Hey, I'm Ryan. A traveler rides a paper plane over the coast.">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,nodejs,go,python,vite,tailwind,cloudflare,git&theme=dark" alt="Tech Stack" />
+  Most of my projects start with <strong><em>“There&nbsp;has&nbsp;to&nbsp;be&nbsp;an&nbsp;easier&nbsp;way.”</em></strong><br>
+  I’m building tools so my AI agents can work together and learn from my&nbsp;corrections.
 </p>
+
+<table align="left">
+<tr><td valign="top">
+
+### Things I've made
+
+<a href="https://github.com/rennzhang/oh-my-experience"><img align="left" src="./assets/notebook.svg" width="42" height="54" alt=""><strong>Oh My Experience</strong></a><br>I won’t teach my AI the same&nbsp;thing&nbsp;twice.
+
+<a href="https://github.com/rennzhang/ai-dispatch"><img align="left" src="./assets/dispatch.svg" width="42" height="54" alt=""><strong>AI Dispatch</strong></a><br>Sometimes I want a second&nbsp;opinion.
+
+<a href="https://github.com/rennzhang/codemirror-editor-vue3"><img align="left" src="./assets/editor.svg" width="42" height="54" alt=""><strong>CodeMirror for Vue 3</strong></a><br>248&nbsp;★ · ~80k npm downloads/month
+
+<a href="https://github.com/rennzhang/easy-espanso"><img align="left" src="./assets/shortcuts.svg" width="42" height="54" alt=""><strong>Easy Espanso</strong></a><br>I got tired of editing YAML for shortcuts.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Claude_Code-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Antigravity-111827?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Oh_My_Pi-0F172A?style=for-the-badge&logo=gnubash&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/-OpenCode-000000?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Gemini_CLI-6366F1?style=for-the-badge&logo=google&logoColor=white" />
+  <picture>
+    <source media="(max-width: 1178px)" srcset="./assets/trail.svg">
+    <img src="./assets/flight.svg" alt="">
+  </picture>
 </p>
 
-<br/>
+</td></tr>
+</table>
+
+<p align="center">
+  <img src="./assets/coast.svg" width="342" alt="The traveler rests on a grassy headland, looking back at the lighthouse.">
+</p>
+
+<h3 align="center">A few habits</h3>
+
+<p align="center">When AI says “It’s fixed,” I ask it to <strong>show&nbsp;me</strong>.</p>
+
+<p align="center">AI makes it easy to add features.<br>I spend more time <strong>deleting them</strong>.</p>
+
+<p align="center">When I hit a wall, I <strong>punch through it</strong>.</p>
+
+<p align="center">
+  <a href="https://blog-renkins-projects.vercel.app/">Blog ↗</a> &nbsp; · &nbsp; <a href="https://x.com/aidev_ren">X ↗</a>
+</p>
+
+<br clear="both">
+
+<p align="center">
+  <strong>Selected writing</strong> · 中文<br>
+  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/figma-to-code-last-mile.html">The last 10% of Figma to code&nbsp;↗</a><br>
+  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/BMAD-workflow.html">Why I code in separate AI chats&nbsp;↗</a>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
+    <img width="62%" alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/rennzhang/rennzhang/output/github-snake.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <sub><em>I build personal AI tools to see how far one person can go.</em></sub>
 </p>
