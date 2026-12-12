@@ -37,17 +37,15 @@
 </td></tr>
 </table>
 
-<h3 align="center"><br>A few habits</h3>
+<h3 align="center"><br>A few things I believe</h3>
+
+<p align="center">The easier it gets to build things,<br>the more it matters <strong>what we choose to build.</strong></p>
 
 <p align="center">When AI says “It’s fixed,” I ask it to <strong>show&nbsp;me</strong>.</p>
 
-<p align="center">AI makes it easy to add features.<br>I spend more time <strong>deleting them</strong>.</p>
+<p align="center">I’ll spend an afternoon getting <strong>the spacing right.</strong></p>
 
 <p align="center">When I hit a wall, I <strong>punch through it</strong>.</p>
-
-<p align="center">
-  <a href="https://blog-renkins-projects.vercel.app/">Blog ↗</a> &nbsp; · &nbsp; <a href="https://x.com/aidev_ren">X ↗</a>
-</p>
 
 <p align="center">
   <img src="./assets/coast.svg" width="316" alt="The traveler rests on a grassy headland, looking back at the lighthouse.">
@@ -56,8 +54,8 @@
 <br clear="both">
 
 <p align="center">
-  <strong>Selected writing</strong> · 中文<br>
-  <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/figma-to-code-last-mile.html">The&nbsp;last&nbsp;10%&nbsp;of&nbsp;Figma&nbsp;to&nbsp;code&nbsp;↗</a>&emsp; <a href="https://blog-renkins-projects.vercel.app/专题系列/AI%20打铁铺/BMAD-workflow.html">Why&nbsp;I&nbsp;code&nbsp;in&nbsp;separate&nbsp;AI&nbsp;chats&nbsp;↗</a>
+  <strong>Selected writing</strong> · 中文 &emsp; <a href="https://blog-renkins-projects.vercel.app/">Blog ↗</a> &nbsp; · &nbsp; <a href="https://x.com/aidev_ren">X ↗</a><br>
+  <a href="https://github.com/rennzhang/blog/blob/main/docs/专题系列/AI%20打铁铺/my-ai-workflow.md">How&nbsp;I&nbsp;code&nbsp;with&nbsp;AI</a>&emsp; <a href="https://github.com/rennzhang/blog/blob/main/docs/专题系列/AI%20打铁铺/figma-to-code-last-mile.md">The&nbsp;last&nbsp;10%&nbsp;of&nbsp;Figma&nbsp;to&nbsp;code</a>&emsp; <a href="https://github.com/rennzhang/blog/blob/main/docs/专题系列/AI%20打铁铺/BMAD-workflow.md">Why&nbsp;I&nbsp;code&nbsp;in&nbsp;separate&nbsp;AI&nbsp;chats</a>
 </p>
 
 <p align="center">
