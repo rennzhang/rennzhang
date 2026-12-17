@@ -1,8 +1,8 @@
 <img src="./assets/summer.svg" width="100%" alt="Hey, I'm Ryan. A traveler rides a paper plane over the coast.">
 
 <p align="center">
-  Most of my projects start with <strong><em>“There&nbsp;has&nbsp;to&nbsp;be&nbsp;an&nbsp;easier&nbsp;way.”</em></strong><br>
-  I’m building tools so my AI agents can work together and learn from my&nbsp;corrections.
+  I’m an <strong>AI builder</strong>. When a task repeats or feels slower than it should, I build a tool for it with&nbsp;AI.<br>
+  Keep using it, keep refining it — that’s how <strong>my&nbsp;AI&nbsp;workflow</strong> took&nbsp;shape.
 </p>
 
 <p align="center">
@@ -15,17 +15,33 @@
 </p>
 
 <table align="left">
-<tr><td valign="top">
+<tr><td valign="top" width="408">
 
-### Things I've made
+### Things I’ve made
 
-<a href="https://github.com/rennzhang/oh-my-experience"><img align="left" src="./assets/notebook.svg" width="42" height="54" alt=""><strong>Oh My Experience</strong></a><br>I won’t teach my AI the same&nbsp;thing&nbsp;twice.
+<p>
+<img align="left" src="./assets/shortcuts.svg" width="42" height="84" alt="">
+<a href="https://github.com/rennzhang/personal-agent-center"><strong>Personal&nbsp;Agent&nbsp;Center</strong></a><br>Architecture of my personal AI command&nbsp;center.<br>
+<a href="https://github.com/rennzhang/skills"><strong>Agent&nbsp;Skills</strong></a><br>Open-source skills from my command&nbsp;center.
+</p>
 
-<a href="https://github.com/rennzhang/ai-dispatch"><img align="left" src="./assets/dispatch.svg" width="42" height="54" alt=""><strong>AI Dispatch</strong></a><br>Sometimes I want a second&nbsp;opinion.
+<p>
+<img align="left" src="./assets/dispatch.svg" width="42" height="84" alt="">
+<a href="https://github.com/rennzhang/ai-dispatch"><strong>AI&nbsp;Dispatch</strong></a><br>Send tasks to any model on any&nbsp;provider.<br>
+<a href="https://github.com/rennzhang/autopilot"><strong>Autopilot</strong></a><br>Multi-agent dev workflow, minimal&nbsp;intervention.
+</p>
 
-<a href="https://github.com/rennzhang/codemirror-editor-vue3"><img align="left" src="./assets/editor.svg" width="42" height="54" alt=""><strong>CodeMirror for Vue 3</strong></a><br>248&nbsp;★ · ~80k npm downloads/month
+<p>
+<img align="left" src="./assets/notebook.svg" width="42" height="84" alt="">
+<a href="https://github.com/rennzhang/ai-history"><strong>AI&nbsp;History</strong></a><br>Search past chats across major coding&nbsp;agents.<br>
+<a href="https://github.com/rennzhang/vault-template"><strong>Vault&nbsp;Template</strong></a><br>Obsidian knowledge base for you and your&nbsp;agents.
+</p>
 
-<a href="https://github.com/rennzhang/easy-espanso"><img align="left" src="./assets/shortcuts.svg" width="42" height="54" alt=""><strong>Easy Espanso</strong></a><br>I got tired of editing YAML for shortcuts.
+<p>
+<img align="left" src="./assets/editor.svg" width="42" height="84" alt="">
+<a href="https://github.com/rennzhang/oh-my-experience"><strong>Oh&nbsp;My&nbsp;Experience</strong></a><br>I won’t teach my AI the same thing&nbsp;twice.<br>
+<a href="https://github.com/rennzhang/vibe-ratchet"><strong>Vibe&nbsp;Ratchet</strong></a><br>Stops AI bloat as oversized files&nbsp;shrink.
+</p>
 
 <p align="center">
   <picture>
@@ -37,21 +53,27 @@
 </td></tr>
 </table>
 
-<h3 align="center"><br>A few things I believe</h3>
+<h3 align="center"><br>How I work</h3>
 
-<p align="center">The easier it gets to build things,<br>the more it matters <strong>what we choose to build.</strong></p>
+<p align="center">When AI makes building easy,<br><strong>judgment and taste</strong> matter&nbsp;most.</p>
 
-<p align="center">When AI says “It’s fixed,” I ask it to <strong>show&nbsp;me</strong>.</p>
+<p align="center">AI can build a demo fast.<br>Great products are <strong>polished, step by&nbsp;step</strong>.</p>
 
-<p align="center">I’ll spend an afternoon getting <strong>the spacing right.</strong></p>
+<p align="center">Frame the architecture, make a <strong>wish</strong> for&nbsp;v1,<br>then <strong>refine and refactor</strong> in real&nbsp;use.</p>
 
-<p align="center">When I hit a wall, I <strong>punch through it</strong>.</p>
+<p align="center">AI loves adding things.<br>Half my job is <strong>deciding what to&nbsp;cut</strong>.</p>
+
+<p align="center">When I hit a wall,<br>I <strong>punch through&nbsp;it</strong>.</p>
 
 <p align="center">
   <img src="./assets/coast.svg" width="316" alt="The traveler rests on a grassy headland, looking back at the lighthouse.">
 </p>
 
 <br clear="both">
+
+<p align="center">
+  <strong>Earlier work</strong> &nbsp;·&nbsp; <a href="https://github.com/rennzhang/codemirror-editor-vue3">CodeMirror for Vue 3</a> &emsp; 248&nbsp;★&nbsp;·&nbsp;~80k&nbsp;monthly&nbsp;npm&nbsp;downloads
+</p>
 
 <p align="center">
   <strong>Selected writing</strong> · 中文 &emsp; <a href="https://blog-renkins-projects.vercel.app/">Blog ↗</a> &nbsp; · &nbsp; <a href="https://x.com/aidev_ren">X ↗</a><br>
